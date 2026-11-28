@@ -1,17 +1,71 @@
-# Junseung Kim (Gri22ly)
+<div align="center">
 
-Backend developer in the making · Software Engineering @ Yonam Institute of Technology
-LikeLion @ YIT 14th Core Team (Backend) · Currently learning Kubernetes, Rust
+# 👋 Junseung Kim
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rla030526@gmail.com)
-[![Schedule](https://img.shields.io/badge/Schedule-Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://gri22ly.notion.site/Schedule_JS-256c51a948fd804b91bdc2a18ac6ce84?source=copy_link)
-[![solved.ac](https://img.shields.io/badge/solved.ac-rla005-0A84FF?style=flat-square)](https://solved.ac/rla005/)
+**Backend developer · building things that ship**
 
-## Tech Stack
+Software Engineering @ Yonam Institute of Technology · LikeLion @ YIT 14th Backend
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rla030526@gmail.com)
+[![Notion](https://img.shields.io/badge/Schedule-000000?style=for-the-badge&logo=notion&logoColor=white)](https://gri22ly.notion.site/Schedule_JS-256c51a948fd804b91bdc2a18ac6ce84?source=copy_link)
+[![solved.ac](https://img.shields.io/badge/solved.ac-rla005-0A84FF?style=for-the-badge)](https://solved.ac/rla005/)
+
+</div>
+
+## ⚡ Now
+
+- 🏗️ Building **행정 구조대**: a React 19 + FastAPI web app that handles project payroll settlement with an agent
+- 📚 Learning **Kubernetes** and **Rust**
+- 🦁 Running the backend track at LikeLion YIT 14th
+
+## 🛠 Stack
+
+<div align="center">
 
 ![](https://skillicons.dev/icons?i=java,python,cpp,ts,react,svelte,spring,flask,go,mysql,sqlite,firebase,supabase,docker,git,githubactions,postman,kubernetes,rust&perline=10)
 
-## Recent Projects
+</div>
+
+## 🚀 Featured
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[haengjeong-rescue-web](https://github.com/Junseung0526/haengjeong-rescue-web)**
+Payroll settlement for project participants, handled with an agent.
+`React 19` `Vite` `FastAPI`
+
+</td>
+<td width="50%" valign="top">
+
+**[self-ai-generator](https://github.com/Junseung0526/self-ai-generator)**
+Prompt to live UI prototype: Gemini API + Sandpack runtime.
+`TypeScript` `Gemini` `Sandpack`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[AlgoSolved-AI](https://github.com/Junseung0526/AlgoSolved-AI)**
+AI-assisted algorithm problem web app.
+`React` `TypeScript` `Gemini`
+
+</td>
+<td valign="top">
+
+**[claude-buddy](https://github.com/Junseung0526/claude-buddy)**
+macOS desktop pet showing what Claude Code and Codex are doing, live.
+`Python`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary>📡 Recently pushed (auto-updated daily)</summary>
+<br>
 
 <!-- RECENT:START -->
 | Repository | Description | Language | Last push |
@@ -23,7 +77,19 @@ LikeLion @ YIT 14th Core Team (Backend) · Currently learning Kubernetes, Rust
 | [eip-midterm-2026-2](https://github.com/Junseung0526/eip-midterm-2026-2) | [2026-2 중간고사] 정보처리기사 1·2과목 학습 노트 — 64개 항목 개념 · SVG 도해 · 시뮬레이터 · 예상문제 · 암기카드 | JavaScript | 2026-11-04 |
 <!-- RECENT:END -->
 
-<sub>Updated automatically every day.</sub>
+</details>
+
+## 🧩 How 행정 구조대 fits together
+
+```mermaid
+flowchart LR
+  U[Browser] --> F[React 19 + Vite]
+  F -->|REST| B[FastAPI]
+  B --> D[(Database)]
+  B --> R[(Redis)]
+  R --> W[Background tasks]
+  W --> D
+```
 
 ## Experience
 
