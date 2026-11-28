@@ -1,95 +1,15 @@
-# [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=2000&color=F7F7F7&width=600&lines=Junseung+Kim;Backend+Developer;Software+Engineering+Student)](https://git.io/typing-svg)
+# Junseung Kim (Gri22ly)
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=280&section=header&text=Gri22ly&fontSize=65&animation=fadeIn" />
-</div>
+Backend developer in the making · Software Engineering @ Yonam Institute of Technology
+LikeLion @ YIT 14th Core Team (Backend) · Currently learning Kubernetes, Rust
 
-### Software Engineering Student @ Yonam Institute of Technology
-
-<div align="center">
-
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rla030526@gmail.com)
 [![Schedule](https://img.shields.io/badge/Schedule-Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://gri22ly.notion.site/Schedule_JS-256c51a948fd804b91bdc2a18ac6ce84?source=copy_link)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rla030526@gmail.com)
-
-**[About](#about)** | **[Tech Stack](#tech-stack)** | **[Experience](#experience)** | **[Recent Projects](#recent-projects)** | **[Activities & Awards](#activities--awards)** | **[GitHub Stats](#github-stats)** | **[Contact](#contact)**
-
-</div>
-
-<br>
-
-## About
-
-| | |
-|---|---|
-| **Education** | Yonam Institute of Technology, Software Engineering |
-| **Role** | LikeLion @ YIT 14th Core Team, Backend Track |
-| **Currently learning** | Kubernetes, Rust |
-| **Recognition** | Excellence Award and Silver Prize, AI Hackathons (2025) |
-| **Focus** | Backend, Docker, CI/CD |
-
-<br>
+[![solved.ac](https://img.shields.io/badge/solved.ac-rla005-0A84FF?style=flat-square)](https://solved.ac/rla005/)
 
 ## Tech Stack
 
-<details open>
-  <summary><b>Languages</b></summary>
-  <br>
-  <a href="https://www.java.com"><img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" /></a>
-  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /></a>
-  <a href="https://isocpp.org"><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /></a>
-</details>
-
-<details open>
-  <summary><b>Frontend</b></summary>
-  <br>
-  <a href="https://react.dev"><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /></a>
-  <a href="https://svelte.dev"><img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" /></a>
-  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /></a>
-</details>
-
-<details open>
-  <summary><b>Backend</b></summary>
-  <br>
-  <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /></a>
-  <a href="https://flask.palletsprojects.com"><img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" /></a>
-  <a href="https://gin-gonic.com"><img src="https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white" /></a>
-</details>
-
-<details>
-  <summary><b>Database</b></summary>
-  <br>
-  <a href="https://www.mysql.com"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /></a>
-  <a href="https://www.oracle.com/database"><img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" /></a>
-  <a href="https://www.sqlite.org"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" /></a>
-  <a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /></a>
-  <a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" /></a>
-</details>
-
-<details>
-  <summary><b>Tools</b></summary>
-  <br>
-  <a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /></a>
-  <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /></a>
-  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" /></a>
-  <a href="https://www.postman.com"><img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" /></a>
-  <a href="https://swagger.io"><img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" /></a>
-</details>
-
-<details open>
-  <summary><b>Currently learning</b></summary>
-  <br>
-  <a href="https://kubernetes.io"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /></a>
-  <a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" /></a>
-</details>
-
-<br>
-
-## Experience
-
-**LikeLion @ YIT 14th Core Team** | Backend Track (`2026.02 - Present`)
-- Designing backend curriculum and managing student study groups.
-
-<br>
+![](https://skillicons.dev/icons?i=java,python,cpp,ts,react,svelte,spring,flask,go,mysql,sqlite,firebase,supabase,docker,git,githubactions,postman,kubernetes,rust&perline=10)
 
 ## Recent Projects
 
@@ -105,7 +25,10 @@
 
 <sub>Updated automatically every day.</sub>
 
-<br>
+## Experience
+
+**LikeLion @ YIT 14th Core Team** · Backend Track (`2026.02 - Present`)
+- Designing backend curriculum and managing student study groups.
 
 ## Activities & Awards
 
@@ -163,53 +86,4 @@
 
 </details>
 
-<br>
-
-<div align="center">
-  <a href="./Activity_Awards_KOR.md">
-    <img src="https://img.shields.io/badge/Full_Activities_and_Awards_(KR)-007ACC?style=flat-square&logo=github&logoColor=white">
-  </a>
-</div>
-
-<br>
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Junseung0526&show_icons=true&theme=dark&count_private=true&hide_border=true&bg_color=0D1117" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Junseung0526&theme=dark&hide_border=true&background=0D1117" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Junseung0526&layout=compact&theme=dark&hide_border=true&bg_color=0D1117" />
-  <a href="https://solved.ac/rla005/">
-    <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=rla005" alt="solved.ac tier" />
-  </a>
-</div>
-
-<details>
-  <summary><b>Contribution activity</b></summary>
-  <br>
-  <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Junseung0526&theme=github-dark&bg_color=0D1117&hide_border=true" />
-  </div>
-</details>
-
-<br>
-
-<div align="center">
-  <img src="https://github.com/Junseung0526/gh-space-shooter/blob/main/gh-space-shooter.gif?raw=true" width="100%" />
-</div>
-
-<br>
-
-## Contact
-
-<div align="center">
-  <a href="mailto:rla005@naver.com">
-    <img src="https://img.shields.io/badge/Naver-03C75A?style=flat-square&logo=naver&logoColor=white" />
-  </a>
-  <a href="mailto:rla030526@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/gri22ly">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
-  </a>
-</div>
+<a href="./Activity_Awards_KOR.md">Full activities and awards (KR) →</a>
