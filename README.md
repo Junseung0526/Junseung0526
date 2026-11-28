@@ -1,71 +1,97 @@
+# [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=2000&color=F7F7F7&width=600&lines=Junseung+Kim;Backend+Developer;Software+Engineering+Student)](https://git.io/typing-svg)
+
 <div align="center">
-
-# Junseung Kim
-
-**Backend developer · building things that ship**
-
-Software Engineering @ Yonam Institute of Technology · LikeLion @ YIT 14th Backend
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rla030526@gmail.com)
-[![Notion](https://img.shields.io/badge/Schedule-000000?style=for-the-badge&logo=notion&logoColor=white)](https://gri22ly.notion.site/Schedule_JS-256c51a948fd804b91bdc2a18ac6ce84?source=copy_link)
-[![solved.ac](https://img.shields.io/badge/solved.ac-rla005-0A84FF?style=for-the-badge)](https://solved.ac/rla005/)
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=280&section=header&text=Gri22ly&fontSize=65&animation=fadeIn" />
 </div>
 
-## Now
-
-- Building **행정 구조대**: a React 19 + FastAPI web app that handles project payroll settlement with an agent
-- Learning **Kubernetes** and **Rust**
-- Running the backend track at LikeLion YIT 14th
-
-## Stack
+### Software Engineering Student @ Yonam Institute of Technology
 
 <div align="center">
 
-![](https://skillicons.dev/icons?i=java,python,cpp,ts,react,svelte,spring,flask,go,mysql,sqlite,firebase,supabase,docker,git,githubactions,postman,kubernetes,rust&perline=10)
+[![Schedule](https://img.shields.io/badge/Schedule-Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://gri22ly.notion.site/Schedule_JS-256c51a948fd804b91bdc2a18ac6ce84?source=copy_link)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rla030526@gmail.com)
+
+**[About](#about)** | **[Tech Stack](#tech-stack)** | **[Experience](#experience)** | **[Recent Projects](#recent-projects)** | **[Activities & Awards](#activities--awards)** | **[GitHub Stats](#github-stats)** | **[Contact](#contact)**
 
 </div>
 
-## Featured
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## About
 
-**[haengjeong-rescue-web](https://github.com/Junseung0526/haengjeong-rescue-web)**
-Payroll settlement for project participants, handled with an agent.
-`React 19` `Vite` `FastAPI`
+| | |
+|---|---|
+| **Education** | Yonam Institute of Technology, Software Engineering |
+| **Role** | LikeLion @ YIT 14th Core Team, Backend Track |
+| **Currently learning** | Kubernetes, Rust |
+| **Recognition** | Excellence Award and Silver Prize, AI Hackathons (2025) |
+| **Focus** | Backend, Docker, CI/CD |
 
-</td>
-<td width="50%" valign="top">
+<br>
 
-**[self-ai-generator](https://github.com/Junseung0526/self-ai-generator)**
-Prompt to live UI prototype: Gemini API + Sandpack runtime.
-`TypeScript` `Gemini` `Sandpack`
+## Tech Stack
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<details open>
+  <summary><b>Languages</b></summary>
+  <br>
+  <a href="https://www.java.com"><img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" /></a>
+  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /></a>
+  <a href="https://isocpp.org"><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /></a>
+</details>
 
-**[AlgoSolved-AI](https://github.com/Junseung0526/AlgoSolved-AI)**
-AI-assisted algorithm problem web app.
-`React` `TypeScript` `Gemini`
+<details open>
+  <summary><b>Frontend</b></summary>
+  <br>
+  <a href="https://react.dev"><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /></a>
+  <a href="https://svelte.dev"><img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" /></a>
+  <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /></a>
+</details>
 
-</td>
-<td valign="top">
-
-**[claude-buddy](https://github.com/Junseung0526/claude-buddy)**
-macOS desktop pet showing what Claude Code and Codex are doing, live.
-`Python`
-
-</td>
-</tr>
-</table>
+<details open>
+  <summary><b>Backend</b></summary>
+  <br>
+  <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /></a>
+  <a href="https://flask.palletsprojects.com"><img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" /></a>
+  <a href="https://gin-gonic.com"><img src="https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white" /></a>
+</details>
 
 <details>
-<summary>Recently pushed (auto-updated daily)</summary>
+  <summary><b>Database</b></summary>
+  <br>
+  <a href="https://www.mysql.com"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /></a>
+  <a href="https://www.oracle.com/database"><img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" /></a>
+  <a href="https://www.sqlite.org"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" /></a>
+  <a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /></a>
+  <a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" /></a>
+</details>
+
+<details>
+  <summary><b>Tools</b></summary>
+  <br>
+  <a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /></a>
+  <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /></a>
+  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" /></a>
+  <a href="https://www.postman.com"><img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" /></a>
+  <a href="https://swagger.io"><img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" /></a>
+</details>
+
+<details open>
+  <summary><b>Currently learning</b></summary>
+  <br>
+  <a href="https://kubernetes.io"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /></a>
+  <a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" /></a>
+</details>
+
 <br>
+
+## Experience
+
+**LikeLion @ YIT 14th Core Team** | Backend Track (`2026.02 - Present`)
+- Designing backend curriculum and managing student study groups.
+
+<br>
+
+## Recent Projects
 
 <!-- RECENT:START -->
 | Repository | Description | Language | Last push |
@@ -77,24 +103,9 @@ macOS desktop pet showing what Claude Code and Codex are doing, live.
 | [eip-midterm-2026-2](https://github.com/Junseung0526/eip-midterm-2026-2) | [2026-2 중간고사] 정보처리기사 1·2과목 학습 노트 — 64개 항목 개념 · SVG 도해 · 시뮬레이터 · 예상문제 · 암기카드 | JavaScript | 2026-11-04 |
 <!-- RECENT:END -->
 
-</details>
+<sub>Updated automatically every day.</sub>
 
-## How 행정 구조대 fits together
-
-```mermaid
-flowchart LR
-  U[Browser] --> F[React 19 + Vite]
-  F -->|REST| B[FastAPI]
-  B --> D[(Database)]
-  B --> R[(Redis)]
-  R --> W[Background tasks]
-  W --> D
-```
-
-## Experience
-
-**LikeLion @ YIT 14th Core Team** · Backend Track (`2026.02 - Present`)
-- Designing backend curriculum and managing student study groups.
+<br>
 
 ## Activities & Awards
 
@@ -152,4 +163,53 @@ flowchart LR
 
 </details>
 
-<a href="./Activity_Awards_KOR.md">Full activities and awards (KR) →</a>
+<br>
+
+<div align="center">
+  <a href="./Activity_Awards_KOR.md">
+    <img src="https://img.shields.io/badge/Full_Activities_and_Awards_(KR)-007ACC?style=flat-square&logo=github&logoColor=white">
+  </a>
+</div>
+
+<br>
+
+## GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Junseung0526&show_icons=true&theme=dark&count_private=true&hide_border=true&bg_color=0D1117" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Junseung0526&theme=dark&hide_border=true&background=0D1117" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Junseung0526&layout=compact&theme=dark&hide_border=true&bg_color=0D1117" />
+  <a href="https://solved.ac/rla005/">
+    <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=rla005" alt="solved.ac tier" />
+  </a>
+</div>
+
+<details>
+  <summary><b>Contribution activity</b></summary>
+  <br>
+  <div align="center">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Junseung0526&theme=github-dark&bg_color=0D1117&hide_border=true" />
+  </div>
+</details>
+
+<br>
+
+<div align="center">
+  <img src="https://github.com/Junseung0526/gh-space-shooter/blob/main/gh-space-shooter.gif?raw=true" width="100%" />
+</div>
+
+<br>
+
+## Contact
+
+<div align="center">
+  <a href="mailto:rla005@naver.com">
+    <img src="https://img.shields.io/badge/Naver-03C75A?style=flat-square&logo=naver&logoColor=white" />
+  </a>
+  <a href="mailto:rla030526@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/gri22ly">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
+  </a>
+</div>
