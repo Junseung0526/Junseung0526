@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Junseung Kim
+# Junseung Kim
 
 **Backend developer · building things that ship**
 
@@ -12,13 +12,13 @@ Software Engineering @ Yonam Institute of Technology · LikeLion @ YIT 14th Back
 
 </div>
 
-## ⚡ Now
+## Now
 
-- 🏗️ Building **행정 구조대**: a React 19 + FastAPI web app that handles project payroll settlement with an agent
-- 📚 Learning **Kubernetes** and **Rust**
-- 🦁 Running the backend track at LikeLion YIT 14th
+- Building **행정 구조대**: a React 19 + FastAPI web app that handles project payroll settlement with an agent
+- Learning **Kubernetes** and **Rust**
+- Running the backend track at LikeLion YIT 14th
 
-## 🛠 Stack
+## Stack
 
 <div align="center">
 
@@ -26,7 +26,7 @@ Software Engineering @ Yonam Institute of Technology · LikeLion @ YIT 14th Back
 
 </div>
 
-## 🚀 Featured
+## Featured
 
 <table>
 <tr>
@@ -64,7 +64,7 @@ macOS desktop pet showing what Claude Code and Codex are doing, live.
 </table>
 
 <details>
-<summary>📡 Recently pushed (auto-updated daily)</summary>
+<summary>Recently pushed (auto-updated daily)</summary>
 <br>
 
 <!-- RECENT:START -->
@@ -79,7 +79,7 @@ macOS desktop pet showing what Claude Code and Codex are doing, live.
 
 </details>
 
-## 🧩 How 행정 구조대 fits together
+## How 행정 구조대 fits together
 
 ```mermaid
 flowchart LR
