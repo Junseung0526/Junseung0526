@@ -7,6 +7,14 @@
 ## 활동 & 수상경력
 
 ### 2026
+- **2026 연암 AI 해커톤** – 3등 우수상 (팀장)
+  <details>
+    <summary>상세 기록 보기</summary>
+    <br>
+    Wandart: 다트 한 번으로 고르는 예산 맞춤 국내 여행 서비스<br>
+    <a href="https://wandart.vercel.app" target="_blank">라이브 데모: wandart.vercel.app</a><br>
+    <a href="https://gri22ly.notion.site/Junseung-Kim-256c51a948fd804b91bdc2a18ac6ce84?p=428c51a948fd81b08e8ef4a3a7b706cf&pm=s" target="_blank">Notion: 2026 연암 AI 해커톤 기록</a>
+  </details>
 - **2026 멋쟁이사자처럼 14기 중앙 해커톤** – 교내 운영진
 - **연암공과대학교 구름 AI 해커톤** – 참가 (1회차·2회차)
   <details>

@@ -24,7 +24,7 @@
 | **Education** | Yonam Institute of Technology, Software Engineering |
 | **Role** | LikeLion @ YIT 14th Core Team, Backend Track |
 | **Currently learning** | Kubernetes, Rust |
-| **Recognition** | Excellence Award and Silver Prize, AI Hackathons (2025) |
+| **Recognition** | 3rd Place Excellence Award, 2026 Yonam AI Hackathon · Excellence Award and Silver Prize, AI Hackathons (2025) |
 | **Focus** | Backend, Docker, CI/CD |
 
 <br>
@@ -113,6 +113,14 @@
   <summary><b>2026</b></summary>
   <br>
 
+- **2026 Yonam AI Hackathon**, **3rd Place (Excellence Award)**, Team Lead
+  <details>
+    <summary>View Details</summary>
+    <br>
+    Wandart: a budget-based domestic travel planner (dart-pick destinations, private preferences, AI itinerary)<br>
+    <a href="https://wandart.vercel.app" target="_blank">Live Demo: wandart.vercel.app</a><br>
+    <a href="https://gri22ly.notion.site/Junseung-Kim-256c51a948fd804b91bdc2a18ac6ce84?p=428c51a948fd81b08e8ef4a3a7b706cf&pm=s" target="_blank">Notion: 2026 Yonam AI Hackathon Notes (KR)</a>
+  </details>
 - **2026 LIKELION 14th Central Hackathon**, Campus Organizer
 - **Yonam Goorm AI Hackathon**, Participant (1st & 2nd Editions)
   <details>
