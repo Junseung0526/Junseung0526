@@ -113,7 +113,7 @@
   <summary><b>2026</b></summary>
   <br>
 
-- **2026 Yonam AI Hackathon**, **3rd Place (Excellence Award)**, Team Lead
+- **2026 Yonam AI Hackathon**, **3rd Place (Excellence Award)**
   <details>
     <summary>View Details</summary>
     <br>
