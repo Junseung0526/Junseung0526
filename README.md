@@ -187,18 +187,18 @@
   <img src="https://github-readme-stats.vercel.app/api?username=Junseung0526&show_icons=true&theme=dark&count_private=true&hide_border=true&bg_color=0D1117" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Junseung0526&theme=dark&hide_border=true&background=0D1117" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Junseung0526&layout=compact&theme=dark&hide_border=true&bg_color=0D1117" />
-  <a href="https://solved.ac/rla005/">
+  <!-- <a href="https://solved.ac/rla005/">
     <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=rla005" alt="solved.ac tier" />
-  </a>
+  </a> -->
 </div>
 
-<details>
+<!-- <details>
   <summary><b>Contribution activity</b></summary>
   <br>
   <div align="center">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=Junseung0526&theme=github-dark&bg_color=0D1117&hide_border=true" />
   </div>
-</details>
+</details> -->
 
 <br>
 
