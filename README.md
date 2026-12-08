@@ -96,11 +96,11 @@
 <!-- RECENT:START -->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
+| [vod-encoding-slides](https://github.com/Junseung0526/vod-encoding-slides) | VOD 인코딩 파이프라인 발표자료 | HTML | 2026-12-07 |
 | [eip-2026-2](https://github.com/Junseung0526/eip-2026-2) | [2026-2] 정보처리기사 필기 중간·기말 통합 학습 노트 — 1~5과목 · 학습 페이지 115개 · SVG 도해 130여 종 · 예상문제 606문항(중간 162 · 기말 444) · 기말 D-day · 추천 강의 | JavaScript | 2026-12-07 |
 | [claude-buddy](https://github.com/Junseung0526/claude-buddy) | A macOS desktop pet that shows what Claude Code, Codex and Antigravity are doing, live. Pixel-art buddy with usage stats, alerts and 5 languages. | Python | 2026-12-06 |
 | [container-academy](https://github.com/Junseung0526/container-academy) | 도커·쿠버네티스를 3D와 인터랙티브 실습으로 배우는 한국어 학습 웹 | TypeScript | 2026-12-05 |
 | [ascii-web](https://github.com/Junseung0526/ascii-web) | - | JavaScript | 2026-12-03 |
-| [haengjeong-rescue-web](https://github.com/Junseung0526/haengjeong-rescue-web) | 행정 구조대 · 사업 참여자 인건비 정산을 에이전트와 함께 처리하는 행정 업무 웹 (React 19 + Vite) | JavaScript | 2026-12-03 |
 <!-- RECENT:END -->
 
 <sub>Updated automatically every day.</sub>
