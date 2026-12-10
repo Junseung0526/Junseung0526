@@ -96,7 +96,7 @@
 <!-- RECENT:START -->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
-| [vod-encoding-slides](https://github.com/Junseung0526/vod-encoding-slides) | VOD 인코딩 파이프라인 발표자료 | HTML | 2026-12-09 |
+| [vod-encoding-slides](https://github.com/Junseung0526/vod-encoding-slides) | VOD 인코딩 파이프라인 발표자료 | HTML | 2026-12-10 |
 | [web-portfolio](https://github.com/Junseung0526/web-portfolio) | 스크롤 인터랙션 포트폴리오 | HTML | 2026-12-08 |
 | [it-trend-widget](https://github.com/Junseung0526/it-trend-widget) | 📱 아이폰 위젯으로 보는 한국·세계 IT 트렌드, 개발 뉴스, 채용 현황 (1시간마다 자동 갱신) | JavaScript | 2026-12-08 |
 | [eip-2026-2](https://github.com/Junseung0526/eip-2026-2) | [2026-2] 정보처리기사 필기 중간·기말 통합 학습 노트 — 1~5과목 · 학습 페이지 115개 · SVG 도해 130여 종 · 예상문제 606문항(중간 162 · 기말 444) · 기말 D-day · 추천 강의 | JavaScript | 2026-12-07 |
