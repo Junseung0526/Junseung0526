@@ -96,7 +96,7 @@
 <!-- RECENT:START -->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
-| [cue-present](https://github.com/Junseung0526/cue-present) | Cue — PDF 끌어다 놓고 QR 한 번. 설치 없이 폰이 발표 리모컨이 됩니다. 노트·다음 장·타이머, 파일은 서버에 안 올라갑니다. | HTML | 2026-12-16 |
+| [cue-present](https://github.com/Junseung0526/cue-present) | Cue — PDF 끌어다 놓고 QR 한 번. 설치 없이 폰이 발표 리모컨이 됩니다. 노트·다음 장·타이머, 파일은 서버에 안 올라갑니다. | HTML | 2026-12-17 |
 | [eip-2026-2](https://github.com/Junseung0526/eip-2026-2) | [2026-2] 정보처리기사 필기 중간·기말 통합 학습 노트 — 1~5과목 · 학습 페이지 115개 · SVG 도해 130여 종 · 예상문제 606문항(중간 162 · 기말 444) · 기말 D-day · 추천 강의 | JavaScript | 2026-12-16 |
 | [vod-encoding-slides](https://github.com/Junseung0526/vod-encoding-slides) | VOD 인코딩 파이프라인 발표자료 | HTML | 2026-12-15 |
 | [vod-encoding-pipeline](https://github.com/Junseung0526/vod-encoding-pipeline) | S3 → SQS → Auto Scaling EC2(ffmpeg) → CloudFront VOD 인코딩 파이프라인 | Python | 2026-12-13 |
