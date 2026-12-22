@@ -96,11 +96,11 @@
 <!-- RECENT:START -->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
+| [ember-grove](https://github.com/Junseung0526/ember-grove) | 밤 숲 서바이벌 게임 Ember Grove | JavaScript | 2026-12-22 |
 | [cue-present](https://github.com/Junseung0526/cue-present) | Cue — PDF 끌어다 놓고 QR 한 번. 설치 없이 폰이 발표 리모컨이 됩니다. 노트·다음 장·타이머, 파일은 서버에 안 올라갑니다. | JavaScript | 2026-12-21 |
 | [eip-2026-2](https://github.com/Junseung0526/eip-2026-2) | 정보처리기사 필기 합격 노트 — 2027 개정 4과목 80문항 · 학습 페이지 122개 · SVG 도해 180여 종 · 기출 168 · 예상문제 684 · 실전 CBT 모의고사 · 회차 D-day · 매일 갱신 추천 강의 | JavaScript | 2026-12-21 |
 | [s32k312-rag-assistant](https://github.com/Junseung0526/s32k312-rag-assistant) | S32K312EVB 보드 자료 기반 RAG 질의응답 API (Spring Boot 4, pgvector, Gemma 4) | Java | 2026-12-17 |
 | [vod-encoding-slides](https://github.com/Junseung0526/vod-encoding-slides) | VOD 인코딩 파이프라인 발표자료 | HTML | 2026-12-15 |
-| [vod-encoding-pipeline](https://github.com/Junseung0526/vod-encoding-pipeline) | S3 → SQS → Auto Scaling EC2(ffmpeg) → CloudFront VOD 인코딩 파이프라인 | Python | 2026-12-13 |
 <!-- RECENT:END -->
 
 <sub>Updated automatically every day.</sub>
